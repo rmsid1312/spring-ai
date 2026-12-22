@@ -1,0 +1,27 @@
+spring:
+  ai:
+    model:
+      chat: anthropic
+    chat:
+      client:
+        enabled: true
+    anthropic:
+      api-key: ${ANTHROPIC_API_KEY}
+#    bedrock:
+#      converse:
+#        chat:
+#          options:
+#            model: "global.anthropic.claude-sonnet-5"
+#      aws:
+#        region: ap-northeast-2
+#        access-key: ${AWS_ACCESS_KEY}
+#        secret-key: ${AWS_SECRET_KEY}
+#    ollama:
+#      chat:
+#        model: llama3.2
+  application:
+    name: openai
+
+logging:
+  pattern:
+    console: "%green(%d{HH:mm:ss.SSS}) %blue(%-5level) %red([%thread]) %yellow(%logger{15}) - %msg %n"
